@@ -1,7 +1,8 @@
 ## Hi there 👋
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DaniloKy&layout=compact&theme=dracula)
+[![Estatísticas do Danilo](https://github-stats-extended.vercel.app/api?username=DaniloKy&layout=compact&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
 
+[![Top Linguagens do Danilo](https://github-stats-extended.vercel.app/api/top-langs/?username=DaniloKy&layout=compact&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 **DaniloKy/DaniloKy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
