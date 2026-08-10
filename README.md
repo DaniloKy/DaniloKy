@@ -1,9 +1,8 @@
 ## Hi there 👋
 
-[![Estatísticas do Danilo](https://github-stats-extended.vercel.app/api?username=DaniloKy&layout=compact&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=DaniloKy&hide_rank=true&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=DaniloKy&hide_rank=true&show_icons=true&include_all_commits=true&theme=transparent)
 
-[![Top Linguagens do Danilo](https://github-stats-extended.vercel.app/api/top-langs/?username=DaniloKy&layout=compact&theme=dracula)](https://github.com/stats-organization/github-stats-extended)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=DaniloKy&hide_progress=true&langs_count=8&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=DaniloKy&hide_progress=true&langs_count=8&theme=transparent)
 <!--
 **DaniloKy/DaniloKy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
